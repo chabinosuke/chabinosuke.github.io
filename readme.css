@@ -109,7 +109,7 @@ h2.first-h2 {
 
 /* 段落とリスト */
 p, li {
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 200;
   letter-spacing: 0.05em;
   color: #e0e0e0;
@@ -171,3 +171,7 @@ li {
     line-height: 1.9;
   }
 }
+p.work-title {
+  font-size: 20px;
+}
+
