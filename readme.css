@@ -93,7 +93,7 @@ hr {
 
 /* 通常の見出し */
 h2 {
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 300;
   letter-spacing: 0.1em;
   color: #e0c1ff;
@@ -109,7 +109,7 @@ h2.first-h2 {
 
 /* 段落とリスト */
 p, li {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 200;
   letter-spacing: 0.05em;
   color: #e0e0e0;
